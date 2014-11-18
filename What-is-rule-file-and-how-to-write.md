@@ -1,4 +1,4 @@
-Anyproxy exposes a lot of interface for you to hack requests. To use them, you have to write a *.js file which is a Node.js module. Here we name this kind of file as **rule file** , which means this file defines the rule to handle all requests.
+Anyproxy exposes a lot of interface for you to hack requests. To use them, you have to write a \*.js file which is a Node.js module. Here we name this kind of file as **rule file** , which means this file defines the rule to handle all requests.
 
 How proxy works
 -----------------------
