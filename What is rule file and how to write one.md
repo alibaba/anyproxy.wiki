@@ -92,8 +92,8 @@ These interface can be grouped into the following phases
 * `pauseBeforeSendingResponse` pause time in ms before sending response to client.
 
 
-TODO
-req
+Tips about rule file
+------------------------
 
 
 
