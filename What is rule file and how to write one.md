@@ -101,3 +101,8 @@ Tips about rule file
 To invoke a rule file
 -------------------------
 * in shell ``anyproxy --rule /path/to/ruleFile.js``
+
+
+Samples
+-------------------------
+* Samples could be found at [https://github.com/alibaba/anyproxy/tree/master/rule_sample](https://github.com/alibaba/anyproxy/tree/master/rule_sample).
