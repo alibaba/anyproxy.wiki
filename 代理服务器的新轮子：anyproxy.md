@@ -80,7 +80,8 @@ AnyProxy规则文件样例
 //rule file
 module.exports = {
 	//在向服务器发出请求前，AnyProxy会调用这个接口，可以在此时修改发送请求的参数
-	replaceRequestOption : function(req,option){ 	    var newOption = option;
+	replaceRequestOption : function(req,option){
+	    var newOption = option;
 	    delete newOption.headers['if-modified-since'];
 	    return newOption;
 	}
