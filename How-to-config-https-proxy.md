@@ -21,16 +21,9 @@ Here is the guide to config your https proxy and using it to intercept your http
 
 ![](http://gtms04.alicdn.com/tps/i4/TB1BlqiHXXXXXX1apXXxQJt_XXX-1229-391.jpg_400x400.jpg)
 
-
 #### about certs
 * to clear all the temperary certificates ``anyproxy --clear``
 * https features may be unstable in windows
-
-
-#### screenshot
-
-
-
 
 #### to start an https proxy
 * ``anyproxy --type https --host my.domain.com``
