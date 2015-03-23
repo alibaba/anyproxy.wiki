@@ -16,7 +16,7 @@ Here is the guide to config your https proxy and using it to intercept your http
 
 #### to intercept(decrypt) https requests
 * start your anyproxy by ``anyproxy --intercept``. When rootCA exists, it will intercept(decrypt) all the https requests for you.
-* if you meet with a warning like 'unsafe connection', please check if the root CA is correctly trusted by your operation system.
+* again, if you meet with a warning like UNAUTHORIZED_CERTIFICATE, please check if the root CA is correctly trusted by your operation system.
 
 
 #### about certs
