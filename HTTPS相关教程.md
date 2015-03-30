@@ -11,12 +11,15 @@ AnyProxy解析HTTPS的原理是自制根证书（rootCA），待终端信任这�
 
 #### Step 2 - 生成RootCA，信任它
 
-* 命令行执行 ``sudo anyproxy --root``
-* 方法一： 执行完成之后，会打开证书的安装路径，打开并信任 rootCA.crt 文件
-* 方法二： 启动anyproxy，浏览器打开 [http://localhost:8002/fetchCrtFile](http://localhost:8002/fetchCrtFile) ，也能获取rootCA.crt文件
-* 方法三：启动anyproxy，[http://localhost:8002/qr_root](http://localhost:8002/qr_root) 可以获取证书路径的二维码，移动端安装时会比较便捷
-* 如果在访问时出现UNAUTHORIZED_CERTIFICATE一类的安全警告，请重新检查证书的安装情况
-* 证书只需生成一次，每个终端都需要信任它
+* 生成RootCA
+    * 命令行执行 ``sudo anyproxy --root``
+* 信任RootCA
+    * 方法一： 执行完成之后，会打开证书的安装路径，打开并信任 rootCA.crt 文件
+    * 方法二： 启动anyproxy，浏览器打开 [http://localhost:8002/fetchCrtFile](http://localhost:8002/fetchCrtFile) ，也能获取rootCA.crt文件
+    * 方法三：启动anyproxy，[http://localhost:8002/qr_root](http://localhost:8002/qr_root) 可以获取证书路径的二维码，移动端安装时会比较便捷
+* 其他
+    * 如果在访问时出现UNAUTHORIZED_CERTIFICATE一类的安全警告，请重新检查证书的安装情况
+    * 证书只需生成一次，使用前每个终端都需要信任它
 
 #### Step 3 - 明文解析HTTPS
 
@@ -27,4 +30,4 @@ AnyProxy解析HTTPS的原理是自制根证书（rootCA），待终端信任这�
 
 #### 其他
 
-* ``anyproxy --clear``可以清除所有已生成的证书
+* ``anyproxy --clear``可以清除所有已生成的证书。清除后，各终端需要重新安装证书。
