@@ -24,7 +24,7 @@ AnyProxy解析HTTPS的原理是自制根证书（rootCA），待终端信任这�
 #### Step 3 - 明文解析HTTPS
 
 * 需要解析HTTPS时，用intercept参数来启动anyproxy ``anyproxy --intercept``
-* 为终端设置代理，在UI界面就能看到明文的HTTPS请求数据了，带把小锁各行的就是HTTPS请求
+* 为终端设置代理，在UI界面就能看到明文的HTTPS请求数据了，带把小锁的就是HTTPS请求
 
 ![](http://gtms04.alicdn.com/tps/i4/TB1BlqiHXXXXXX1apXXxQJt_XXX-1229-391.jpg_400x400.jpg)
 
