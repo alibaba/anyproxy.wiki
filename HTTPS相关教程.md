@@ -17,6 +17,11 @@ AnyProxy解析HTTPS的原理是自制根证书（rootCA），待终端信任这�
     * 方法一： 执行完成之后，会打开证书的安装路径，打开并信任 rootCA.crt 文件
     * 方法二： 启动anyproxy，浏览器打开 [http://localhost:8002/fetchCrtFile](http://localhost:8002/fetchCrtFile) ，也能获取rootCA.crt文件
     * 方法三：启动anyproxy，[http://localhost:8002/qr_root](http://localhost:8002/qr_root) 可以获取证书路径的二维码，移动端安装时会比较便捷
+* 信任流程
+    * Windows
+![https://t.alipayobjects.com/tfscom/T1D3hfXeFtXXXXXXXX.jpg_700x.jpg](https://t.alipayobjects.com/tfscom/T1D3hfXeFtXXXXXXXX.jpg_700x.jpg)
+    * Mac
+![https://t.alipayobjects.com/tfscom/T1NwFfXn0oXXXXXXXX.jpg](https://t.alipayobjects.com/tfscom/T1NwFfXn0oXXXXXXXX.jpg)
 * 其他
     * 如果在访问时出现UNAUTHORIZED_CERTIFICATE一类的安全警告，请重新检查证书的安装情况
     * 证书只需生成一次，使用前每个终端都需要信任它
