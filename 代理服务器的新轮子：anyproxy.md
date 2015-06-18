@@ -1,4 +1,4 @@
-是的，我大支付宝的前端攻城师们又写了一个代理服务器，基于Node.js，取名 **anyproxy**（[项目主页](https://github.com/alibaba/anyproxy)）。
+是的，我大支付宝的前端攻城师们又写了一个代理服务器，基于Node.js，取名 **AnyProxy**。
 
 引子
 --------------
