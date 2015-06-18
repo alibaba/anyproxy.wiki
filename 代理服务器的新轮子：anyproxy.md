@@ -131,6 +131,6 @@ AnyProxy其他特性
 --------------
 ![](http://gtms04.alicdn.com/tps/i4/TB1XfxDHpXXXXXpapXX20ySQVXX-512-512.png_200x200.jpg)
 
-* AnyProxy已经[开源在了Github]()，并可以使用npm下载安装。
+* [HTTPS相关配置的中文文档](https://github.com/alibaba/anyproxy/wiki/HTTPS%E7%9B%B8%E5%85%B3%E6%95%99%E7%A8%8B)
 * 完整的文档和介绍：[https://github.com/alibaba/anyproxy](https://github.com/alibaba/anyproxy), 喜欢的话可以给我们加个star。
 * 有任何问题，欢迎提issue，或是PR，或者加入anyproxy用户旺旺群答疑：1203077233。
