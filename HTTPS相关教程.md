@@ -38,5 +38,5 @@ AnyProxy解析HTTPS的原理是自制根证书（rootCA），待终端信任这�
 #### 其他
 
 * ``anyproxy --clear``可以清除所有已生成的证书。清除后，各终端需要重新安装证书。
-* 日常开发中，*不要使用*``anyproxy --type https``来调试。AnyProxy使用https over http的方法来进行代理，而这条命令启动的是一个https代理服务器，两者使用场景完全不同。
+* 日常开发中，**不要使用**``anyproxy --type https``来调试。AnyProxy使用https over http的方法来进行代理，而这条命令启动的是一个https代理服务器，两者使用场景完全不同。
 
